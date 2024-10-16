@@ -12,10 +12,15 @@ SENSORI DI DISTANZA:
 - applicazioni in ambito medicale comuni/singole dei 3
 - conclusione su vantaggi di ognuno
 
+CONTROLLARE BUZZER (che resistenza ci serve?) 
+
 ## IMU
+- fall detection (+ bibliografia)
+- filippo:quartioni
 
 ## PROXIMITY SENSOR
-
+- proviamo esempi libreria ST
+- bibliografia per numero di sensori e trovare un senso 
 
 
 
